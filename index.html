@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>صفحة تجريبية - Ahmedfath00/Ah</title>
+    <style>
+      :root{--bg:#f7f9fb;--card:#fff;--accent:#0b5ed7;--muted:#6c757d}
+      body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#111;background:var(--bg);} 
+      header{background:linear-gradient(90deg,var(--accent),#2aa0ff);color:#fff;padding:1.25rem}
+      .container{max-width:900px;margin:1.25rem auto;padding:1rem}
+      .card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 6px 18px rgba(10,10,10,0.06)}
+      a.button{display:inline-block;background:var(--accent);color:#fff;padding:0.5rem 0.9rem;border-radius:6px;text-decoration:none}
+      footer{color:var(--muted);text-align:center;margin:1.25rem 0}
+      @media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#0f1724;--accent:#2aa0ff;--muted:#9aa4b2} body{color:#e6eef8}}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>مرحبًا بك في صفحة Ahmedfath00</h1>
+        <p style="margin:0.25rem 0 0.5rem;opacity:0.95">صفحة HTML بسيطة أنشأتها تلقائيًا — قابلة للتعديل.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>مقدمة</h2>
+        <p>هذه صفحة HTML أساسية تحتوي على بنية متوافقة مع اللغة العربية (RTL)، وتنسيق بسيط ليُستخدم كنقطة انطلاق لموقعك.</p>
+        <ul>
+          <li>دعم RTL (من اليمين إلى اليسار)</li>
+          <li>تصميم بسيط ومستجيب</li>
+          <li>نص عربي افتراضي يمكنك تعديله</li>
+        </ul>
+        <p><a class="button" href="#contact">تواصل معي</a></p>
+      </section>
+
+      <section class="card" style="margin-top:1rem">
+        <h2 id="contact">نموذج تواصل</h2>
+        <form action="#" method="post">
+          <div style="display:flex;flex-direction:column;gap:0.5rem">
+            <label>الاسم
+              <input name="name" type="text" placeholder="اسمك" style="width:100%;padding:0.6rem;border-radius:6px;border:1px solid #ddd">
+            </label>
+            <label>البريد الإلكتروني
+              <input name="email" type="email" placeholder="name@example.com" style="width:100%;padding:0.6rem;border-radius:6px;border:1px solid #ddd">
+            </label>
+            <label>رسالتك
+              <textarea name="message" rows="4" placeholder="اكتب رسالتك هنا" style="width:100%;padding:0.6rem;border-radius:6px;border:1px solid #ddd"></textarea>
+            </label>
+            <div>
+              <button type="submit" style="background:var(--accent);color:#fff;padding:0.6rem 0.9rem;border-radius:6px;border:none">إرسال</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="container">
+        <small>مُنشأة بواسطة سكربت — Ahmedfath00/Ah &middot; 2025</small>
+      </div>
+    </footer>
+  </body>
+</html>
